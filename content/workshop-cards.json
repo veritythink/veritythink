@@ -1,0 +1,141 @@
+[
+  {
+    "title": "The Reading Room",
+    "blurb": "A growing collection. A world of questions. Explore Andrej's work through real covers, themes and a lucky dip.",
+    "go": "Open the reading room",
+    "href": "https://workshop.veritythink.com/papers/",
+    "tags": [
+      "Personal research"
+    ]
+  },
+  {
+    "title": "The Situation Room",
+    "blurb": "A concept mockup of an automated emergency overview: basics, trusted sources, funding and dated editions. Demo with fictional data only.",
+    "go": "Open the mockup",
+    "href": "https://workshop.veritythink.com/situation-room/",
+    "tags": [
+      "Humanitarian",
+      "Proof of concept"
+    ]
+  },
+  {
+    "title": "DHN Situation Room",
+    "blurb": "The Digital Humanitarian Network edition of the emergency overview idea, organised country-first. A demo with fictional data, not live reporting.",
+    "go": "Open the demo ↗",
+    "href": "https://overview.digitalhumanitarians.com/",
+    "tags": [
+      "Humanitarian",
+      "Proof of concept"
+    ]
+  },
+  {
+    "title": "Sale scanning",
+    "blurb": "A shopping list that checks the shops itself. On sale? You hear about it. Not on sale? Blessed silence.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/sale-scan/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Flight price monitoring",
+    "blurb": "Trip wishes with a budget and a date window, checked on schedule. Only fares that clear the bar make the cut.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/flight-watch/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Family research",
+    "blurb": "A spreadsheet of ancestors, a trail of archives. Centuries of family history, one documented finding at a time.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/family-research/",
+    "tags": [
+      "Personal research"
+    ]
+  },
+  {
+    "title": "DHN Brand",
+    "blurb": "The Digital Humanitarian Network's existing identity, brought together as a practical brand site: logo downloads, colours, typography and usage guidance. Brand assets require DHN approval.",
+    "go": "Open the brand site ↗",
+    "href": "https://brand.digitalhumanitarians.com/",
+    "tags": [
+      "Humanitarian"
+    ]
+  },
+  {
+    "title": "Accommodation Hunter",
+    "blurb": "A home search run from a spreadsheet: rent or buy, criteria per hunt, and findings logged with honest doubts. Built and tested, not yet running on a schedule.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/accommodation-hunter/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Scholarship Hunter",
+    "blurb": "A funding search run from a spreadsheet: a profile in, a sourced shortlist out, with every exclusion and every doubt logged. Run on request.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/scholarship-hunter/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Humanitarian AI Jobs Over Time",
+    "blurb": "Historical ReliefWeb job adverts matching selected AI search phrases, separated into title-flagged AI candidates (duties not verified), data-related roles and other mentions, with classification evidence.",
+    "go": "Open the analysis",
+    "href": "https://workshop.veritythink.com/ai-jobs/",
+    "tags": [
+      "Humanitarian",
+      "MVP"
+    ]
+  },
+  {
+    "title": "Humanitarian Key Figure Extraction",
+    "blurb": "Ten WHO situation reports read cover to cover: every cholera figure lifted with its source passage, and every date conflict kept in plain sight.",
+    "go": "Open the analysis",
+    "href": "https://workshop.veritythink.com/key-figure-extraction/",
+    "tags": [
+      "Humanitarian",
+      "Proof of concept"
+    ]
+  },
+  {
+    "title": "Members Board",
+    "blurb": "A static page with Google sign-in and an allow list. The data sits in a private spreadsheet, and only approved people can read it or add to it. Setup is written up to copy.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/members-board/",
+    "tags": [
+      "Proof of concept"
+    ]
+  },
+  {
+    "title": "Swimming Map",
+    "blurb": "Every pool, lagoon and mountain lake I have swum in, on a map that reads straight from a spreadsheet. Add a row and a pin appears. The map also runs on its own page, ready to embed.",
+    "go": "Open the map",
+    "href": "https://workshop.veritythink.com/swimming/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "The Blog, Moved to GitHub",
+    "blurb": "A decade of posts, moved off Tumblr into a repo. Each post is a Google Doc, a spreadsheet row publishes it, old links still work, and the RSS feed carries on.",
+    "go": "Read the blog",
+    "href": "https://blog.veritythink.com/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Moving house",
+    "blurb": "veritythink.com leaves its old CMS for something plainer: Google Docs and Sheets on the inside, a fast static site on the outside. New look, same address, one piece at a time.",
+    "go": "See the plan",
+    "href": "https://workshop.veritythink.com/moving-house/",
+    "tags": [
+      "MVP"
+    ]
+  }
+]
