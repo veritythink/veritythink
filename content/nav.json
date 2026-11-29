@@ -73,18 +73,6 @@
       ]
     },
     {
-      "key": "linkedin",
-      "label": "LinkedIn",
-      "href": "https://www.linkedin.com/in/andrejverity/",
-      "menu": false,
-      "footer": true,
-      "menu_order": 999,
-      "footer_order": 6.0,
-      "sites": [
-        "all"
-      ]
-    },
-    {
       "key": "privacy",
       "label": "Privacy",
       "href": "https://workshop.veritythink.com/privacy/",
