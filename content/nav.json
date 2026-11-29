@@ -1,0 +1,104 @@
+{
+  "links": [
+    {
+      "key": "home",
+      "label": "Home",
+      "href": "https://veritythink.com/",
+      "menu": true,
+      "footer": false,
+      "menu_order": 1.0,
+      "footer_order": 999,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "blog",
+      "label": "Blog",
+      "href": "https://blog.veritythink.com/",
+      "menu": true,
+      "footer": true,
+      "menu_order": 2.0,
+      "footer_order": 1.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "reading-room",
+      "label": "Reading Room",
+      "href": "https://veritythink.com/papers/",
+      "menu": true,
+      "footer": true,
+      "menu_order": 3.0,
+      "footer_order": 2.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "workshop",
+      "label": "Workshop",
+      "href": "https://workshop.veritythink.com/",
+      "menu": true,
+      "footer": true,
+      "menu_order": 4.0,
+      "footer_order": 3.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "about",
+      "label": "About",
+      "href": "https://veritythink.com/about/",
+      "menu": true,
+      "footer": true,
+      "menu_order": 5.0,
+      "footer_order": 4.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "contact",
+      "label": "Contact",
+      "href": "https://veritythink.com/contact/",
+      "menu": false,
+      "footer": true,
+      "menu_order": 999,
+      "footer_order": 5.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/andrejverity/",
+      "menu": false,
+      "footer": true,
+      "menu_order": 999,
+      "footer_order": 6.0,
+      "sites": [
+        "all"
+      ]
+    },
+    {
+      "key": "privacy",
+      "label": "Privacy",
+      "href": "https://workshop.veritythink.com/privacy/",
+      "menu": false,
+      "footer": true,
+      "menu_order": 999,
+      "footer_order": 7.0,
+      "sites": [
+        "workshop"
+      ]
+    }
+  ],
+  "text": {
+    "copyright": "© Andrej Verity · verity•think",
+    "tagline": "Humanitarian ideas. Technology. Possibility."
+  }
+}
