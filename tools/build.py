@@ -44,7 +44,7 @@ def shell(title, desc, depth, cur, body, hero=None, extra_head=''):
             f'<link rel="icon" type="image/png" sizes="96x96" href="{r}favicon-96x96.png"><title>{esc(title)}</title>'
             f'<meta name="description" content="{esc(desc)}"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">'
             f'<link href="https://fonts.googleapis.com/css?family=PT+Serif:400,400i,700&display=swap" rel="stylesheet"><style>{CSS}</style>{extra_head}</head>'
-            f'<body>{hero}{body}{footer(depth)}</body></html>')
+            f'<body>{hero}{body}{footer(depth)}<script src="https://veritythink.com/nav.js" defer></script></body></html>')
 
 def slim_hero(depth, cur, eyebrow, h1):
     return (f'<header class="hero slim"><div aria-hidden="true" class="orb"></div>{nav(depth, cur)}'
@@ -298,11 +298,8 @@ hero = ('<header class="hero"><div aria-hidden="true" class="orb"></div>' + nav(
  '<div class="cta sans"><a class="btn p" href="#blog">Start reading &darr;</a><a class="btn g" href="contact/">Get in touch</a></div></div></div></header>'
  '<div aria-hidden="true" class="ticker sans"><div>Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  Blog  &bull;  Reading Room  &bull;  Workshop  &bull;  About  &bull;  </div></div>')
 
-pills = ("<script>fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vQVtdbSc09089D-KjpwY4M0SNSwhtGzjnvCcByS4VaCC5CJKxGB4KyRVuFSfiu09iwZjoN4zrYFEauj/pub?gid=990643714&single=true&output=csv').then(r=>r.text()).then(t=>{"
- "const rows=[];let row=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='\"'){if(t[i+1]=='\"'){f+='\"';i++}else q=false}else f+=c}else if(c=='\"')q=true;else if(c==','){row.push(f);f=''}else if(c=='\\n'){row.push(f);rows.push(row);row=[];f=''}else if(c!='\\r')f+=c}"
- "if(f||row.length){row.push(f);rows.push(row)}"
- "const sel=rows.slice(1).filter(r=>/^(true|yes|x)$/i.test((r[6]||'').trim())&&r[0]&&r[3]).sort((a,b)=>(parseFloat(a[7])||999)-(parseFloat(b[7])||999));"
- "if(!sel.length)return;const box=document.getElementById('wsPills');box.innerHTML='';sel.forEach(r=>{const a=document.createElement('a');a.href=r[3];a.textContent=r[0];box.appendChild(a)})}).catch(()=>{})</script>")
+pills = ("<script>fetch('content/workshop.json').then(r=>r.json()).then(sel=>{"
+ "if(!sel.length)return;const box=document.getElementById('wsPills');box.innerHTML='';sel.forEach(r=>{const a=document.createElement('a');a.href=r.url;a.textContent=r.text;box.appendChild(a)})}).catch(()=>{})</script>")
 live = ("<script>fetch('https://blog.veritythink.com/feed.xml').then(r=>r.text()).then(x=>{const d=new DOMParser().parseFromString(x,'text/xml');"
         "const items=[...d.querySelectorAll('item')].slice(0,3);if(!items.length)return;const box=document.getElementById('posts');box.replaceChildren(...items.map(i=>{"
         "const a=document.createElement('a');a.className='postCard';a.href=i.querySelector('link').textContent;const s=document.createElement('small');"
