@@ -9,8 +9,9 @@ No ids or tokens are printed or written to the output.
 import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
-WS_CARDS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop-cards.json')
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop.json')
+WS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop.json')
+CARDS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop-cards.json')
+NAV_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'nav.json')
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'about.json')
 EXPECTED = ['intro', 'quote', 'the name', 'beyond work']  # followed by the closing section
 SKIP_TITLES = {'notes (not published)'}
@@ -89,7 +90,7 @@ def parse_doc(raw):
     return sections
 
 def sheet(sid, tab, token):
-    rng = urllib.parse.quote("'%s'!A1:H60" % tab, safe='')
+    rng = urllib.parse.quote("'%s'!A1:I60" % tab, safe='')
     d = json.loads(api('https://sheets.googleapis.com/v4/spreadsheets/%s/values/%s' % (sid, rng), token))
     return d.get('values', [])
 
@@ -166,6 +167,43 @@ def write_workshop():
     open(WS_OUT, 'w', encoding='utf-8').write(new)
     print('PASS: Workshop pills read (%d). %s' % (len(items), 'Changed.' if new != old else 'No change.'))
 
+def write_nav():
+    """Menus and footers on every site: "Navigation" tab (links) and "Site text" tab (footer line)."""
+    token = os.environ['GOOGLE_ACCESS_TOKEN']
+    cfg = json.loads(os.environ['SITE_SOURCE_CONFIG'])
+    try:
+        rows = sheet(cfg['site_sheet_id'], 'Navigation', token)[1:]
+        text_rows = sheet(cfg['site_sheet_id'], 'Site text', token)[1:]
+    except Exception as e:
+        print('NOTE: Navigation tabs not read (%s). Menus and footers unchanged.' % type(e).__name__)
+        return
+    def num(v):
+        try: return float(v)
+        except Exception: return 999
+    def yes(v): return v.strip().lower() in ('yes', 'y', 'true', 'x')
+    links = []
+    for r in rows:
+        r = [c.strip() if isinstance(c, str) else str(c) for c in r] + [''] * (9 - len(r))
+        href = clean_href(r[2])
+        if not r[1] or not href or 'google.com' in urllib.parse.urlparse(href).netloc: continue
+        if not yes(r[8]): continue
+        sites = [x.strip().lower() for x in r[7].split(',') if x.strip()] or ['all']
+        links.append({'key': r[0], 'label': r[1], 'href': href, 'menu': yes(r[3]), 'footer': yes(r[4]),
+                      'menu_order': num(r[5]), 'footer_order': num(r[6]), 'sites': sites})
+    text = {}
+    for r in text_rows:
+        if len(r) >= 2 and r[0].strip() and r[1].strip():
+            text[r[0].strip()] = r[1].strip()
+    if not [l for l in links if l['menu']] or not [l for l in links if l['footer']]:
+        print('NOTE: Navigation tab has no menu or no footer links. Menus and footers unchanged.')
+        return
+    links.sort(key=lambda l: (l['menu_order'], l['footer_order']))
+    new = json.dumps({'links': links, 'text': text}, ensure_ascii=False, indent=2) + '\n'
+    old = open(NAV_OUT, encoding='utf-8').read() if os.path.exists(NAV_OUT) else ''
+    open(NAV_OUT, 'w', encoding='utf-8').write(new)
+    print('PASS: Navigation read (%d links). %s' % (len(links), 'Changed.' if new != old else 'No change.'))
+
 if __name__ == '__main__':
     main()
     write_workshop()
+    write_nav()
