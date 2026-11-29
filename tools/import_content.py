@@ -9,6 +9,7 @@ No ids or tokens are printed or written to the output.
 import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
+WS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop.json')
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'about.json')
 EXPECTED = ['intro', 'quote', 'the name', 'beyond work']  # followed by the closing section
 SKIP_TITLES = {'notes (not published)'}
@@ -87,7 +88,7 @@ def parse_doc(raw):
     return sections
 
 def sheet(sid, tab, token):
-    rng = urllib.parse.quote("'%s'!A1:F60" % tab, safe='')
+    rng = urllib.parse.quote("'%s'!A1:H60" % tab, safe='')
     d = json.loads(api('https://sheets.googleapis.com/v4/spreadsheets/%s/values/%s' % (sid, rng), token))
     return d.get('values', [])
 
@@ -124,5 +125,33 @@ def main():
     open(OUT, 'w', encoding='utf-8').write(new)
     print('PASS: About content read (%d sections, %d cards). %s' % (len(out['sections']), len(cards), 'Changed.' if new != old else 'No change.'))
 
+def write_workshop():
+    """Home page Workshop pills from the "Workshop" tab: Show on home = TRUE, sorted by Home order."""
+    token = os.environ['GOOGLE_ACCESS_TOKEN']
+    cfg = json.loads(os.environ['SITE_SOURCE_CONFIG'])
+    try:
+        rows = sheet(cfg['site_sheet_id'], 'Workshop', token)[1:]
+    except Exception as e:
+        print('NOTE: Workshop tab not read (%s). Home pills unchanged.' % type(e).__name__)
+        return
+    def num(v):
+        try: return float(v)
+        except Exception: return 999
+    items = []
+    for r in rows:
+        r = r + [''] * (8 - len(r))
+        link = clean_href(r[3].strip())
+        if r[0].strip() and link and r[6].strip().lower() in ('true', 'yes', 'y', 'x'):
+            items.append((num(r[7]), {'text': r[0].strip(), 'url': link}))
+    items = [i[1] for i in sorted(items, key=lambda i: i[0])]
+    if not items:
+        print('NOTE: no Workshop rows marked Show on home. Home pills unchanged.')
+        return
+    new = json.dumps(items, ensure_ascii=False, indent=2) + '\n'
+    old = open(WS_OUT, encoding='utf-8').read() if os.path.exists(WS_OUT) else ''
+    open(WS_OUT, 'w', encoding='utf-8').write(new)
+    print('PASS: Workshop pills read (%d). %s' % (len(items), 'Changed.' if new != old else 'No change.'))
+
 if __name__ == '__main__':
     main()
+    write_workshop()
