@@ -1,0 +1,68 @@
+{
+  "cards": [
+    {
+      "label": "Responsible AI",
+      "link": "",
+      "text": "How AI can help humanitarian organizations without putting people at risk."
+    },
+    {
+      "label": "Information and data",
+      "link": "",
+      "text": "The information and tools people rely on during a crisis, and how to improve them."
+    },
+    {
+      "label": "Learning by building",
+      "link": "",
+      "text": "Small tools and sites that turn ideas into something you can click. Together with my Instinct Agent."
+    }
+  ],
+  "links": {
+    "contact": {
+      "text": "Contact me",
+      "url": "https://veritythink.com/contact/"
+    },
+    "linkedin": {
+      "text": "LinkedIn",
+      "url": "https://www.linkedin.com/in/andrejverity/"
+    },
+    "name_story": {
+      "text": "Read the full story →",
+      "url": "https://veritythink.com/about/whats-in-a-name/"
+    }
+  },
+  "sections": [
+    {
+      "paras": [
+        "I am a digital humanitarian, AI strategist and disaster responder with over 20 years of experience in international organizations.",
+        "My work connects emerging technology with the practical realities of humanitarian response, from responsible AI to the information and tools people rely on during a crisis.",
+        "This site is where my writing, ideas and experiments come together. My <a href=\"https://blog.veritythink.com/\">blog</a> and <a href=\"https://veritythink.com/papers/\">Reading Room</a> explore the questions. My <a href=\"https://workshop.veritythink.com/\">Workshop</a> puts some of them into practice."
+      ],
+      "title": "Intro"
+    },
+    {
+      "paras": [
+        "Technology changes. The human questions stick around.",
+        "The idea behind verity•think"
+      ],
+      "title": "Quote"
+    },
+    {
+      "paras": [
+        "Verity•think is a play on my surname, a nod to Orwell’s doublethink, and a reminder that these are my own thoughts, not those of an organization or group."
+      ],
+      "title": "The name"
+    },
+    {
+      "paras": [
+        "I swim a lot, and keep a map of every place I have ever swum, powered by a Google Spreadsheet. I am also deep into family history. The map and other small projects live in the <a href=\"https://workshop.veritythink.com/swimming/\">Workshop</a>."
+      ],
+      "title": "Beyond work"
+    },
+    {
+      "paras": [
+        "I value collaborators who challenge my thinking, bring a different perspective and want to make useful things together. If something here sparks an idea, get in touch."
+      ],
+      "title": "Let’s make something useful."
+    }
+  ]
+}
