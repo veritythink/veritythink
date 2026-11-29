@@ -23,7 +23,7 @@
       parent.appendChild(a);
     });
   }
-  fetch('https://veritythink.com/content/nav.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+  fetch('https://veritythink.com/content/nav.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
     var all = (d.links || []).filter(function (l) { return l.label && l.href && (l.sites.indexOf('all') > -1 || l.sites.indexOf(site) > -1); });
     var menu = all.filter(function (l) { return l.menu; }).sort(function (a, b) { return a.menu_order - b.menu_order; });
     var foot = all.filter(function (l) { return l.footer; }).sort(function (a, b) { return a.footer_order - b.footer_order; });
