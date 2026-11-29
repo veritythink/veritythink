@@ -9,7 +9,8 @@ No ids or tokens are printed or written to the output.
 import json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from html.parser import HTMLParser
 
-WS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop.json')
+WS_CARDS_OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop-cards.json')
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'workshop.json')
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'about.json')
 EXPECTED = ['intro', 'quote', 'the name', 'beyond work']  # followed by the closing section
 SKIP_TITLES = {'notes (not published)'}
@@ -137,6 +138,19 @@ def write_workshop():
     def num(v):
         try: return float(v)
         except Exception: return 999
+    # Workshop page cards: every row with a title and a link, ordered by Sort order
+    cards = []
+    for r in sorted([r for r in rows if r], key=lambda r: num(r[5]) if len(r) > 5 else 999):
+        r = r + [''] * (8 - len(r))
+        href = clean_href(r[3].strip())
+        if r[0].strip() and href:
+            cards.append({'title': r[0].strip(), 'blurb': r[1].strip(), 'go': r[2].strip(), 'href': href,
+                          'tags': [t.strip() for t in r[4].split(',') if t.strip()]})
+    if cards:
+        newc = json.dumps(cards, ensure_ascii=False, indent=2) + '\n'
+        oldc = open(CARDS_OUT, encoding='utf-8').read() if os.path.exists(CARDS_OUT) else ''
+        open(CARDS_OUT, 'w', encoding='utf-8').write(newc)
+        print('PASS: Workshop cards read (%d). %s' % (len(cards), 'Changed.' if newc != oldc else 'No change.'))
     items = []
     for r in rows:
         r = r + [''] * (8 - len(r))
