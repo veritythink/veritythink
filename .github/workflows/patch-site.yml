@@ -1,0 +1,35 @@
+name: Patch site (run a script from the preview repo)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'Script name in patch/ of veritythink.github.io (without .py)'
+        default: 'footer'
+permissions:
+  contents: write
+concurrency:
+  group: patch-site
+jobs:
+  patch:
+    if: github.repository == 'veritythink/veritythink'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Get the patch
+        run: git clone --depth 1 https://github.com/veritythink/veritythink.github.io /tmp/src
+      - name: Apply
+        run: python3 "/tmp/src/patch/${SCRIPT//[^a-z0-9_-]/}.py"
+        env:
+          SCRIPT: ${{ github.event.inputs.script }}
+      - name: Commit and push
+        run: |
+          if git diff --quiet; then echo 'No change.'; else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Patch: ${SCRIPT//[^a-z0-9_-]/}"
+            git push
+          fi
+        env:
+          SCRIPT: ${{ github.event.inputs.script }}
