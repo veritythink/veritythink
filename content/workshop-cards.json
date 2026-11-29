@@ -137,5 +137,14 @@
     "tags": [
       "MVP"
     ]
+  },
+  {
+    "title": "The vinyl shelf",
+    "blurb": "A record collection in numbers: oldest and newest album, albums per five years, and a sign-in list with genre filters.",
+    "go": "Open the shelf",
+    "href": "https://workshop.veritythink.com/vinyl/",
+    "tags": [
+      "Personal research"
+    ]
   }
 ]
