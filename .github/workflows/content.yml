@@ -41,7 +41,7 @@ jobs:
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add content/about.json content/workshop.json content/workshop-cards.json about/index.html
+            git add content/about.json content/workshop.json content/workshop-cards.json content/nav.json about/index.html
             git commit -m "Update About page from Google Doc and Sheet"
             git push
           fi
