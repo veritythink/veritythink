@@ -1,9 +1,5 @@
 [
   {
-    "text": "Humanitarian Key Figure Extraction",
-    "url": "https://workshop.veritythink.com/key-figure-extraction/"
-  },
-  {
     "text": "The Situation Room",
     "url": "https://workshop.veritythink.com/situation-room/"
   },
@@ -18,5 +14,9 @@
   {
     "text": "Swimming Map",
     "url": "https://workshop.veritythink.com/swimming/"
+  },
+  {
+    "text": "Humanitarian Key Figure Extraction",
+    "url": "https://workshop.veritythink.com/key-figure-extraction/"
   }
 ]
