@@ -146,5 +146,15 @@
     "tags": [
       "Personal research"
     ]
+  },
+  {
+    "title": "Ask ReliefWeb",
+    "blurb": "A small language model downloads once and runs in your browser. Ask about a crisis; it searches ReliefWeb and summarizes the latest reports, with links. Alpha.",
+    "go": "Ask a question",
+    "href": "https://workshop.veritythink.com/reliefweb-chatbot/",
+    "tags": [
+      "Humanitarian",
+      "Proof of concept"
+    ]
   }
 ]
