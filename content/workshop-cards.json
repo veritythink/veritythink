@@ -156,5 +156,14 @@
       "Humanitarian",
       "Proof of concept"
     ]
+  },
+  {
+    "title": "Tapper: Plus Edition",
+    "blurb": "The 1983 arcade classic, rebuilt for the browser. Serve the drinks, catch the empties, and install it on your phone to play offline.",
+    "go": "Play the game",
+    "href": "https://workshop.veritythink.com/tapper/",
+    "tags": [
+      "MVP"
+    ]
   }
 ]
