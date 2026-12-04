@@ -166,5 +166,25 @@
       "MVP",
       "Game"
     ]
+  },
+  {
+    "title": "MCP over a Google Sheet",
+    "blurb": "A fictional humanitarian Google Sheet, served to AI assistants as a small read-only MCP server. Three pieces: a Sheet, an Apps Script and a Cloudflare Worker. Access on request.",
+    "go": "See the setup",
+    "href": "https://workshop.veritythink.com/mcp-sheet/",
+    "tags": [
+      "Humanitarian",
+      "Proof of concept"
+    ]
+  },
+  {
+    "title": "Datasette Lite",
+    "blurb": "The same fictional humanitarian data, explored in your browser. Search, filter and write SQL with nothing to install and no server behind it.",
+    "go": "Explore the data",
+    "href": "https://workshop.veritythink.com/datasette-lite/",
+    "tags": [
+      "Humanitarian",
+      "MVP"
+    ]
   }
 ]
