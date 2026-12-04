@@ -139,7 +139,7 @@
     ]
   },
   {
-    "title": "The vinyl shelf",
+    "title": "Vinyl Shelf",
     "blurb": "A record collection in numbers: oldest and newest album, albums per five years, and a sign-in list with genre filters.",
     "go": "Open the shelf",
     "href": "https://workshop.veritythink.com/vinyl/",
@@ -158,7 +158,7 @@
     ]
   },
   {
-    "title": "Games",
+    "title": "Retro Games",
     "blurb": "Classic arcades, rebuilt for the browser: Tapper, Pac-Man, Frogger, Space Invaders and Donkey Kong. Fan remakes you can play in a tab and install on your phone.",
     "go": "Open the games",
     "href": "https://workshop.veritythink.com/games/",
@@ -168,7 +168,7 @@
     ]
   },
   {
-    "title": "MCP over a Google Sheet",
+    "title": "MCP on Google Sheets",
     "blurb": "A fictional humanitarian Google Sheet, served to AI assistants as a small read-only MCP server. Three pieces: a Sheet, an Apps Script and a Cloudflare Worker. Access on request.",
     "go": "See the setup",
     "href": "https://workshop.veritythink.com/mcp-sheet/",
