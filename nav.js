@@ -31,7 +31,7 @@
     if (m && menu.length) build(m, menu);
     var f = document.querySelector('footer .footLinks');
     if (f && foot.length) build(f, foot);
-    var t = d.text || {}, s = document.querySelector('footer > span');
+    var t = d.text || {}, s = document.querySelector('footer > span, footer > div:first-child:not(.footLinks):not(.fnote)');
     var wn = (site === 'workshop' && t.workshop_note) ? t.workshop_note : '';
     var ft = document.querySelector('footer');
     if (ft && wn && !ft.querySelector('.fnote')) {
