@@ -186,5 +186,15 @@
       "Humanitarian",
       "MVP"
     ]
+  },
+  {
+    "title": "Oilers Pace Tracker",
+    "blurb": "How fast are McDavid, Draisaitl and Bouchard scoring this season? Game-by-game lines, an 82-game pace for each, and a look at how the pace has moved, set against Gretzky, Lemieux and Orr season totals.",
+    "go": "Open the tracker",
+    "href": "https://workshop.veritythink.com/oilers-pace/",
+    "tags": [
+      "Personal research",
+      "MVP"
+    ]
   }
 ]

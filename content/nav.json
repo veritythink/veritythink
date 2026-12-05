@@ -95,10 +95,33 @@
       "sites": [
         "workshop"
       ]
+    },
+    {
+      "key": "about-projects",
+      "label": "About these projects",
+      "href": "https://workshop.veritythink.com/privacy/#about",
+      "menu": false,
+      "footer": true,
+      "menu_order": 999,
+      "footer_order": 8.0,
+      "sites": [
+        "workshop"
+      ]
     }
   ],
   "text": {
     "copyright": "© Andrej Verity · verity•think",
-    "tagline": "Humanitarian ideas. Technology. Possibility."
+    "tagline": "Humanitarian ideas. Technology. Possibility.",
+    "workshop_note": "Personal, non-commercial projects. Not affiliated with any data source.",
+    "about_intro": "The Workshop is a set of personal projects by Andrej Verity. I build them for fun and to learn. They are not a business, and nothing here is for sale.",
+    "about_affiliation": "These projects are not connected to, approved by, or endorsed by any organization, sports league, company, publisher or data source they mention. Names and trademarks belong to their owners. When a page uses public data, the source is named on that page.",
+    "about_analysis": "Charts, numbers, predictions and summaries are my own work. They can be wrong or out of date. Please don't use them for money, health, legal, betting or work decisions. I'm not responsible for decisions anyone makes from them.",
+    "about_tracking_intro": "The Workshop has no ads, no analytics, no tracking tools and sets no cookies of its own. Some things still happen, and you should know about them:",
+    "about_tracking_1": "Pages load fonts from Google Fonts, and some load map or chart code from other hosts (unpkg, cdnjs). Those hosts can see your IP address, as with any website.",
+    "about_tracking_2": "The Members Board and Vinyl Shelf use \"Sign in with Google\". Google handles that sign-in and may use its own cookies for it.",
+    "about_tracking_3": "The Reading Room saves a copy of its list in your browser so it loads faster. The games may save settings or scores in your browser too. You can clear this in your browser settings.",
+    "about_tracking_4": "GitHub Pages hosts the site and may keep ordinary server logs.",
+    "about_tracking_outro": "I don't sell or share your information.",
+    "about_contact": "Use the contact page. Project-specific privacy notes are below."
   }
 }
