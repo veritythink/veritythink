@@ -32,6 +32,13 @@
     var f = document.querySelector('footer .footLinks');
     if (f && foot.length) build(f, foot);
     var t = d.text || {}, s = document.querySelector('footer > span');
+    var wn = (site === 'workshop' && t.workshop_note) ? t.workshop_note : '';
+    var ft = document.querySelector('footer');
+    if (ft && wn && !ft.querySelector('.fnote')) {
+      var p = document.createElement('div'); p.className = 'fnote'; p.textContent = wn;
+      p.style.cssText = 'flex-basis:100%;font-size:.8rem;opacity:.85';
+      ft.appendChild(p);
+    }
     if (s && (t.copyright || t.tagline)) s.textContent = [t.copyright, t.tagline].filter(Boolean).join(' \u00b7 ');
   }).catch(function () {});
 })();
