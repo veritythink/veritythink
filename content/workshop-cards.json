@@ -196,5 +196,24 @@
       "Personal research",
       "MVP"
     ]
+  },
+  {
+    "title": "Security Check-up",
+    "blurb": "A routine health check for the sites and the code behind them, run on autopilot. It looks from the outside in, and stays quiet unless something needs attention.",
+    "go": "See the approach",
+    "href": "https://workshop.veritythink.com/security-checkup/",
+    "tags": [
+      "MVP"
+    ]
+  },
+  {
+    "title": "Who Decides?",
+    "blurb": "A quiz on the Humanitarian Decision Makers Taxonomy. Ten made-up crisis scenarios, one question each: who actually makes the call? Includes the original 2013 graphic.",
+    "go": "Play the quiz",
+    "href": "https://workshop.veritythink.com/who-decides/",
+    "tags": [
+      "Humanitarian",
+      "Game"
+    ]
   }
 ]
