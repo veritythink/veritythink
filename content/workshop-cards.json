@@ -215,5 +215,15 @@
       "Humanitarian",
       "Game"
     ]
+  },
+  {
+    "title": "LeBron James: the career in charts",
+    "blurb": "Five teams, 24 seasons, 43,000 points and counting. Every shot he has taken, the records still falling, and the age curve that refuses to bend. Data from NBA.com, updated after every game.",
+    "go": "Open the charts",
+    "href": "https://workshop.veritythink.com/lebron/",
+    "tags": [
+      "Personal research",
+      "MVP"
+    ]
   }
 ]
