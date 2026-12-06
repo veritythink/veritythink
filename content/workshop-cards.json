@@ -225,5 +225,15 @@
       "Personal research",
       "MVP"
     ]
+  },
+  {
+    "title": "Lionel Messi: the career in charts",
+    "blurb": "Three clubs and a country, 937 goals and counting. The Argentina arc from the losses to everything, every Barcelona and Paris shot mapped, and the race to a thousand. Data: StatsBomb, ESPN, Wikipedia. Updated after every Inter Miami game.",
+    "go": "Open the charts",
+    "href": "https://workshop.veritythink.com/messi/",
+    "tags": [
+      "Personal research",
+      "MVP"
+    ]
   }
 ]
