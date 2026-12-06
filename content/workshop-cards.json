@@ -235,5 +235,15 @@
       "Personal research",
       "MVP"
     ]
+  },
+  {
+    "title": "Patrick Mahomes: the career in charts",
+    "blurb": "All 335 touchdown passes on a football field, the record book, seven playoff runs, and his pace against Marino, Manning, Brady and Rodgers. Data: nflverse. Updated after every Chiefs game.",
+    "go": "Open the charts",
+    "href": "https://workshop.veritythink.com/mahomes/",
+    "tags": [
+      "Personal research",
+      "MVP"
+    ]
   }
 ]
