@@ -188,16 +188,6 @@
     ]
   },
   {
-    "title": "Oilers Pace Tracker",
-    "blurb": "How fast are McDavid, Draisaitl and Bouchard scoring this season? Game-by-game lines, an 82-game pace for each, and a look at how the pace has moved, set against Gretzky, Lemieux and Orr season totals.",
-    "go": "Open the tracker",
-    "href": "https://workshop.veritythink.com/oilers-pace/",
-    "tags": [
-      "Personal research",
-      "MVP"
-    ]
-  },
-  {
     "title": "Security Check-up",
     "blurb": "A routine health check for the sites and the code behind them, run on autopilot. It looks from the outside in, and stays quiet unless something needs attention.",
     "go": "See the approach",
@@ -214,6 +204,26 @@
     "tags": [
       "Humanitarian",
       "Game"
+    ]
+  },
+  {
+    "title": "Who is in the story?",
+    "blurb": "Which humanitarian actors publish ReliefWeb reports, and which are merely mentioned? 1,884 reports from Afghanistan, Sudan, oPt and Ethiopia, tagged by the eight branches of the Decision Makers Taxonomy, with the method and its limits shown.",
+    "go": "Open the analysis",
+    "href": "https://workshop.veritythink.com/who-is-in-the-story/",
+    "tags": [
+      "Humanitarian",
+      "MVP"
+    ]
+  },
+  {
+    "title": "Oilers Pace Tracker",
+    "blurb": "How fast are McDavid, Draisaitl and Bouchard scoring this season? Game-by-game lines, an 82-game pace for each, and a look at how the pace has moved, set against Gretzky, Lemieux and Orr season totals.",
+    "go": "Open the tracker",
+    "href": "https://workshop.veritythink.com/oilers-pace/",
+    "tags": [
+      "Personal research",
+      "MVP"
     ]
   },
   {
