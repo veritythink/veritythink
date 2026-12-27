@@ -265,5 +265,15 @@
       "Personal research",
       "MVP"
     ]
+  },
+  {
+    "title": "Cybersecurity: the curve is bending",
+    "blurb": "Software flaws, AI-driven attacks, ransomware and data breaches on one chart, with the milestones marked and the limits of the numbers spelled out. Why it matters for humanitarian work.",
+    "go": "See the curve",
+    "href": "https://workshop.veritythink.com/cyber-incidents/",
+    "tags": [
+      "Humanitarian",
+      "MVP"
+    ]
   }
 ]
